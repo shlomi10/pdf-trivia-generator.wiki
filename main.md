@@ -1,0 +1,1 @@
+Main FastAPI application: This is the entry point of your backend server. All routes, endpoints, and middleware are loaded from here.
